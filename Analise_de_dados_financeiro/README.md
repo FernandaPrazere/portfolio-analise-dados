@@ -26,4 +26,9 @@ Base de dados financeira em formato Excel.
 
 ## 📈 Entregáveis
 - Dashboard de análise financeira em Power BI (duas páginas)
+  Add dashboard image
+## 📊 Dashboard
+
+![Dashboard Financiro](dashboard/AnáliseFinanceira.png)
+
 
