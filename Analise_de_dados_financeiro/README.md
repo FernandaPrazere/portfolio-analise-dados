@@ -29,6 +29,6 @@ Base de dados financeira em formato Excel.
   Add dashboard image
 ## 📊 Dashboard
 
-![Dashboard Financiro](dashboard/AnáliseFinanceira.png)
+![Dashboard Financeiro](dashboard/AnáliseFinanceiralink.png)
 
 
